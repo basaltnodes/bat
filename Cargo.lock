@@ -166,7 +166,7 @@ dependencies = [
  "serde_yaml",
  "serial_test",
  "shell-words",
- "syn 2.0.119",
+ "syn 3.0.9",
  "syntect",
  "tempfile",
  "terminal-colorsaurus",
